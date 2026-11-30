@@ -4,7 +4,7 @@ date: 2026-11-03
 categories: [Life]
 tags: [Books, Book Review, Ego, Stoicism, Ryan Holiday, Humility]
 description: A dark, brutally honest review of Ryan Holiday's Ego Is the Enemy, with five takeaways that annoyingly work.
-image:https://images.unsplash.com/photo-1634615991101-984adec3c5a7?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D
+image: https://images.unsplash.com/photo-1617704716344-8d987ac681a4?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D
 ---
 
 I finished *Ego Is the Enemy* by Ryan Holiday and I have thoughts. Naturally, I think they are very good thoughts, which is the exact problem the book is about.
