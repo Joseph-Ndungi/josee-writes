@@ -78,7 +78,6 @@ And if you want your own numbers beyond Wrapped, Spotify lets you request your d
 **Press coverage and secondary sources**
 - [Codecademy interview with a Wrapped 2021 data engineer](https://www.codecademy.com/resources/blog/?p=6597). A first person account of translating SQL concepts into a Scala pipeline.
 
-
 Happy Life.
 
 ---
