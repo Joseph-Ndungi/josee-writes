@@ -36,4 +36,4 @@ This is one of many. I’ll be building lots of little projects to automate my s
 
 To everyone who remembered: thank you. The bot may type the words, but I mean them.
 
-Happy Life!
+Happy New Year!
