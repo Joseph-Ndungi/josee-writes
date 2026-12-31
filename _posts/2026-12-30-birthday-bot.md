@@ -9,7 +9,7 @@ image: "https://images.unsplash.com/photo-1611988615248-5d4f0b9ac31e?q=80&w=1170
 
 My birthday falls on New Year’s Day. It sounds glamorous: fireworks, countdowns, the whole world awake. The catch is that the whole world is busy celebrating something else. “Happy New Year” gets all the airtime, and “and happy birthday” squeezes in at the end, if it makes it at all.
 
-This year, I want to relax. So, to those who remember to send a message without needing a reminder, you deserve a special thank you. 😂
+This year, I want to relax. So, to those who'll remember to send a message without needing a reminder, you deserve a special thank you. 😂
 
 So, like any reasonable person who could simply type “thank you”, I spent time writing code to do it for me.
 
